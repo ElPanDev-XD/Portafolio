@@ -1,0 +1,51 @@
+{
+  "personalInfo": {
+    "name": "Alex Mercer",
+    "title": "Desarrollador Full Stack & Diseñador de Experiencias",
+    "about": "Hola, soy Alex. Me dedico a construir interfaces de usuario de alto impacto y arquitecturas backend robustas. Combino el arte del diseño interactivo con el rigor de la ingeniería de software para crear experiencias digitales fluidas, modernas y envolventes que responden en tiempo real al usuario.",
+    "location": "Buenos Aires, Argentina",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Alex",
+    "resumeUrl": "#"
+  },
+  "contact": {
+    "email": "alex.mercer@example.com",
+    "github": "https://github.com/alexmercer",
+    "discord": "https://discord.gg/inviteCode",
+    "linkedin": "https://linkedin.com/in/alexmercer"
+  },
+  "languages": [
+    { "name": "JavaScript (ES6+)", "level": "Experto", "category": "Frontend", "icon": "js" },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Frontend", "icon": "ts" },
+    { "name": "React & Vue.js", "level": "Experto", "category": "Frontend", "icon": "react" },
+    { "name": "Node.js", "level": "Avanzado", "category": "Backend", "icon": "node" },
+    { "name": "Python & FastAPI", "level": "Intermedio", "category": "Backend", "icon": "python" },
+    { "name": "CSS3 / Sass / Tailwind", "level": "Experto", "category": "Frontend", "icon": "css" },
+    { "name": "PostgreSQL & MongoDB", "level": "Avanzado", "category": "Base de Datos", "icon": "db" }
+  ],
+  "projects": [
+    {
+      "title": "Celestia Engine",
+      "description": "Un motor de simulación celeste de alto rendimiento sobre HTML5 Canvas, optimizado para interpolaciones fluidas y respuestas gravitacionales del cursor.",
+      "technologies": ["HTML5 Canvas", "JavaScript", "Glassmorphism CSS"],
+      "github": "https://github.com/alexmercer/celestia",
+      "demo": "#",
+      "image": "https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "title": "Aether Colaborativo",
+      "description": "Una aplicación web de productividad que sincroniza tableros de tareas en tiempo real utilizando WebSockets y persistencia distribuida.",
+      "technologies": ["TypeScript", "React", "Node.js", "PostgreSQL"],
+      "github": "https://github.com/alexmercer/aether",
+      "demo": "#",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "title": "Chronos Analytics",
+      "description": "Tablero de telemetría y análisis de rendimiento para aplicaciones en la nube, con visualizaciones dinámicas de tráfico y consumo de memoria.",
+      "technologies": ["Python", "FastAPI", "React", "D3.js"],
+      "github": "https://github.com/alexmercer/chronos",
+      "demo": "#",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+    }
+  ]
+}

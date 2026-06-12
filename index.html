@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Estelar — Diseñador & Desarrollador</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo de Canvas para las Estrellas -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Interfaz de Usuario -->
+    <div class="app-container">
+        <!-- Navegación -->
+        <header class="app-header">
+            <div class="logo">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/>
+                    <path d="M12 2V6M12 18V22M2 12H6M18 12H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text" id="header-logo-text">PORTAFOLIO</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio" class="active">Sobre Mí</a>
+                <a href="#lenguajes">Habilidades</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#control">Ajustes</a>
+            </nav>
+            <div class="header-action">
+                <span class="badge" id="header-badge">ONLINE</span>
+            </div>
+        </header>
+
+        <!-- Contenedor Principal (Layout Asimétrico) -->
+        <main class="main-content">
+            <!-- Sección Hero / Sobre Mí -->
+            <section id="inicio" class="hero-section">
+                <div class="hero-text">
+                    <div class="profile-meta">
+                        <img id="profile-avatar" src="https://api.dicebear.com/7.x/bottts/svg?seed=Alex" alt="Avatar" class="profile-avatar">
+                        <span class="profile-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span id="profile-location-text">Cargando...</span>
+                        </span>
+                    </div>
+                    <h1 class="hero-title" id="hero-title">Cargando información...</h1>
+                    <p class="hero-description" id="hero-about">
+                        Por favor espera mientras se inicializan los sistemas estelares de telemetría y se cargan los datos del portafolio.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#proyectos" class="btn btn-primary">
+                            <span>Ver Proyectos</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contacto" class="btn btn-secondary">Conectar</a>
+                    </div>
+                </div>
+
+                <!-- HUD Telemetría en Vivo -->
+                <div class="telemetry-hud glass-card">
+                    <div class="card-header">
+                        <span class="indicator-dot green pulsing"></span>
+                        <h3>Telemetría de Órbita</h3>
+                    </div>
+                    <div class="hud-grid">
+                        <div class="hud-item">
+                            <span class="hud-label">Cursor X, Y</span>
+                            <span id="hud-coords" class="hud-value">0, 0</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">Densidad Estelar</span>
+                            <span id="hud-stars" class="hud-value">10</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">Rendimiento</span>
+                            <span id="hud-fps" class="hud-value">60 FPS</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">Atracción Relativa</span>
+                            <span id="hud-gravity" class="hud-value">0.0 G</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Lenguajes / Habilidades -->
+            <section id="lenguajes" class="languages-section">
+                <div class="section-intro">
+                    <h2 class="section-title">Lenguajes & Habilidades</h2>
+                    <p class="section-subtitle">Tecnologías y herramientas que domino para dar vida a las ideas digitales.</p>
+                </div>
+                <div class="languages-grid" id="languages-container">
+                    <!-- Dinámico desde JSON -->
+                </div>
+            </section>
+
+            <!-- Sección de Proyectos -->
+            <section id="proyectos" class="projects-section">
+                <div class="section-intro">
+                    <h2 class="section-title">Proyectos Destacados</h2>
+                    <p class="section-subtitle">Una selección de desarrollos donde conviven estética y código robusto.</p>
+                </div>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Dinámico desde JSON -->
+                </div>
+            </section>
+
+            <!-- Sección de Contacto -->
+            <section id="contacto" class="contact-section">
+                <div class="section-intro">
+                    <h2 class="section-title">Hablemos</h2>
+                    <p class="section-subtitle">¿Tienes un proyecto en mente o quieres charlar? Conéctate conmigo a través de mis canales oficiales.</p>
+                </div>
+                <div class="contact-grid" id="contact-container">
+                    <!-- Dinámico desde JSON -->
+                </div>
+            </section>
+
+            <!-- Sección de Ajustes de Fondo (Módulo de Afinación) -->
+            <section id="control" class="control-section">
+                <div class="section-intro">
+                    <h2 class="section-title">El Módulo de Afinación</h2>
+                    <p class="section-subtitle">Ajusta los parámetros cuánticos del dosel estelar del portafolio en tiempo real.</p>
+                </div>
+
+                <div class="control-deck-grid">
+                    <!-- Tarjeta de Controles -->
+                    <div class="control-card glass-card">
+                        <div class="control-group">
+                            <div class="control-header">
+                                <label for="star-count">Densidad Estelar</label>
+                                <span id="val-star-count" class="slider-val">10</span>
+                            </div>
+                            <input type="range" id="star-count" min="5" max="15" step="1" value="10" class="slider">
+                            <span class="control-info">Ajusta el número de estrellas activas en el firmamento.</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-header">
+                                <label for="proximity-radius">Radio de Reacción</label>
+                                <span id="val-proximity-radius" class="slider-val">70px</span>
+                            </div>
+                            <input type="range" id="proximity-radius" min="50" max="250" step="5" value="70" class="slider">
+                            <span class="control-info">Distancia máxima a la que el cursor afecta a las estrellas.</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-header">
+                                <label for="max-expansion">Expansión Máxima</label>
+                                <span id="val-max-expansion" class="slider-val">2.1x</span>
+                            </div>
+                            <input type="range" id="max-expansion" min="1.5" max="5.0" step="0.1" value="2.1" class="slider">
+                            <span class="control-info">Tamaño relativo máximo que alcanza una estrella expandida.</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-header">
+                                <label for="drift-speed">Velocidad de Deriva</label>
+                                <span id="val-drift-speed" class="slider-val">0.2</span>
+                            </div>
+                            <input type="range" id="drift-speed" min="0" max="3" step="0.1" value="0.2" class="slider">
+                            <span class="control-info">Regula el lento movimiento cósmico continuo del fondo.</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-header">
+                                <label for="glow-intensity">Intensidad del Brillo</label>
+                                <span id="val-glow-intensity" class="slider-val">6px</span>
+                            </div>
+                            <input type="range" id="glow-intensity" min="0" max="20" step="1" value="6" class="slider">
+                            <span class="control-info">Ajusta el efecto difuminado de luz en las estrellas cercanas.</span>
+                        </div>
+                    </div>
+
+                    <!-- Modos de Interacción y Estados -->
+                    <div class="presets-card glass-card">
+                        <h3>Comportamiento del Cursor</h3>
+                        <p class="presets-desc">Define la naturaleza física de tu influencia sobre las partículas estelares.</p>
+                        
+                        <div class="behavior-options">
+                            <button class="behavior-btn active" data-mode="expand">
+                                <div class="btn-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="4"/>
+                                        <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
+                                    </svg>
+                                </div>
+                                <div class="btn-text">
+                                    <h4>Expansión Orgánica</h4>
+                                    <p>Las estrellas aumentan de tamaño suavemente.</p>
+                                </div>
+                            </button>
+
+                            <button class="behavior-btn" data-mode="repel">
+                                <div class="btn-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v20M2 12h20"/>
+                                        <path d="M17 7l5-5M7 17l-5 5M17 17l5 5M7 7l-5-5"/>
+                                    </svg>
+                                </div>
+                                <div class="btn-text">
+                                    <h4>Gravedad Gravitacional</h4>
+                                    <p>Las estrellas huyen del cursor repeliéndose.</p>
+                                </div>
+                            </button>
+
+                            <button class="behavior-btn" data-mode="attract">
+                                <div class="btn-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M12 8v8M8 12h8"/>
+                                    </svg>
+                                </div>
+                                <div class="btn-text">
+                                    <h4>Atracción de Luz</h4>
+                                    <p>Las estrellas son arrastradas magnéticamente.</p>
+                                </div>
+                            </button>
+                        </div>
+
+                        <div class="deck-actions">
+                            <button id="btn-reset" class="btn btn-secondary full-width">Restablecer Valores Predeterminados</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Pie de Página -->
+        <footer class="app-footer">
+            <p>© 2026 <span id="footer-name">Alex Mercer</span>. Hecho con pasión e interactividad líquida.</p>
+            <p class="footer-meta">Siempre Oscuro • Estrellas Activas</p>
+        </footer>
+    </div>
+
+    <!-- Script de la aplicación -->
+    <script src="app.js"></script>
+</body>
+</html>
